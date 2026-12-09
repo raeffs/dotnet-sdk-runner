@@ -3,7 +3,7 @@
 
 ARG SDK
 
-FROM node:26.14.0-bookworm-slim AS node
+FROM node:26.15.0-bookworm-slim AS node
 FROM mcr.microsoft.com/dotnet/sdk:10.0.405-noble-aot AS sdk10
 FROM mcr.microsoft.com/dotnet/sdk:11.0.101-resolute-aot AS sdk11
 
